@@ -1,0 +1,154 @@
+*{
+    margin: 0;
+    padding: 0;
+   box-sizing: border-box;
+}
+.title4{
+        position: absolute;
+        left: 500px;
+        top: 110px;
+        text-decoration: underline;
+}
+.div1{
+    width:100% ;
+    height: 60px;
+    position: fixed;
+    top: 0;
+    background-color: rgba(0, 255, 255, 0.185);
+}
+.img1{
+    width: 120;
+    height: 60;
+    float: left;
+}
+.links{
+    float: right;
+    list-style:none ;
+    
+}
+.links li {
+    display: inline-block;
+   padding-top: 20px;
+   padding-left: 20px;
+}
+.links li a{color: aqua;
+    text-decoration: none;
+}
+.div5{
+    background-image: url(../img/img/f2.jpg);
+    background-repeat:no-repeat;
+    background-size: cover;
+    height: 700px;
+    width: 100%;
+    bottom: 300px;
+    float: left;}  
+.div2{
+    position: absolute;
+    margin: auto;
+   height: 500px;
+    width: 900px;
+   background-color: rgba(0, 255, 255, 0.185);
+    top: 200px;
+   left: 180px;
+    text-align: center;
+}
+.div3{
+    height: 300px;
+    width: 250px;
+    border: 1px solid white;
+    margin-top: 100px;
+    color: rgba(255, 255, 255, 0.658);
+}
+.title1,.title2,.title3{
+text-decoration: underline;
+}
+.div4{
+     position: absolute;
+    margin: auto;
+    height: 70px;
+    width: 70px;
+    background-color: rgba(0, 234, 255, 0.626);
+    border-radius: 50%;
+    padding-top: 25px;
+    margin-left: 90px;
+    margin-top: 50px;
+    
+}
+.p1{
+    margin-top: 110pt;
+    text-decoration: overline;
+}
+.p2{
+    margin-top: 20px;
+    text-decoration: overline
+}
+.button1{
+    margin-top: 20px;
+}
+.div6{
+    margin: auto;
+    margin-left: 300px;
+    position: absolute;
+    bottom: 200px;
+    color: rgba(255, 255, 255, 0.658);
+     height: 300px;
+    width: 250px;
+    border: 1px solid white;
+    top: 190px
+}
+.div7{
+     position: absolute;
+    margin: auto;
+    height: 70px;
+    width: 70px;
+    background-color: rgba(0, 234, 255, 0.626);
+    border-radius: 50%;
+    padding-top: 25px;
+    margin-left: 90px;
+    margin-top: 50px;
+    
+}
+.p3{
+    margin-top: 160px;
+    text-decoration: overline;
+}
+.p4{
+    margin-top: 20px;
+    text-decoration: overline;
+}
+.button2{
+    margin-top: 10px;
+}
+.div8{
+     margin: auto;
+    left: 600px;
+    position: absolute;
+    bottom: 200px;
+    color: rgba(255, 255, 255, 0.658);
+     height: 300px;
+    width: 250px;
+    border: 1px solid white;
+   top: 200px; 
+}
+.div9{
+      position: absolute;
+    margin: auto;
+    height: 70px;
+    width: 70px;
+    background-color: rgba(0, 234, 255, 0.626);
+    border-radius: 50%;
+    padding-top: 25px;
+    margin-left: 90px;
+    margin-top: 50px;
+}
+.p5{
+    margin-top: 150;
+    text-decoration: overline;
+}
+.p6{
+    margin-top: 20px;
+    text-decoration: overline;
+}
+.button3{
+    margin-top: 30px;
+}
